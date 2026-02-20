@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern Admin Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Navbar -->
+<div class="navbar">
+    <h2 class="logo">Purple</h2>
+    <input type="text" placeholder="Search projects..." class="search">
+    <div class="profile">👤 David Grey</div>
+</div>
+
+<div class="container">
+
+    <!-- Cards -->
+    <div class="cards">
+        <div class="card pink">
+            <h3>Weekly Sales</h3>
+            <h2>$15,000</h2>
+            <p>Increased by 60%</p>
+        </div>
+
+        <div class="card blue">
+            <h3>Weekly Orders</h3>
+            <h2>45,6334</h2>
+            <p>Decreased by 10%</p>
+        </div>
+
+        <div class="card green">
+            <h3>Visitors Online</h3>
+            <h2>95,5741</h2>
+            <p>Increased by 5%</p>
+        </div>
+    </div>
+
+    <!-- Charts -->
+    <div class="charts">
+
+        <div class="chart-box">
+            <h3>Visit And Sales Statistics</h3>
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="chart-box">
+            <h3>Traffic Sources</h3>
+            <canvas id="pieChart"></canvas>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
